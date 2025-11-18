@@ -1,0 +1,53 @@
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "emoji-user-example"
+version = "0.1.0"
+description = "Example project using emoji-printer from GitHub"
+readme = "README.md"
+requires-python = ">=3.6"
+authors = [
+    {name = "Cheng Zhang", email = "czhang0328@example.com"}
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+# Install emoji-printer directly from GitHub
+# Option 1: Install from the main/master branch (always latest)
+dependencies = [
+    "emoji-printer @ git+ssh://git@github.com/zczcmlml/python-example-git-package.git",
+]
+
+# Alternative options (uncomment to use):
+# Option 2: Install from a specific tag (recommended for stable versions)
+# dependencies = [
+#     "emoji-printer @ git+ssh://git@github.com/zczcmlml/python-example-git-package.git@v0.1.0",
+# ]
+
+# Option 3: Install from a specific branch
+# dependencies = [
+#     "emoji-printer @ git+ssh://git@github.com/zczcmlml/python-example-git-package.git@develop",
+# ]
+
+# Option 4: Install from a specific commit
+# dependencies = [
+#     "emoji-printer @ git+ssh://git@github.com/zczcmlml/python-example-git-package.git@abc123",
+# ]
+
+# Option 5: Use HTTPS instead of SSH (doesn't require SSH keys)
+# dependencies = [
+#     "emoji-printer @ git+https://github.com/zczcmlml/python-example-git-package.git",
+# ]
+
+[project.urls]
+"Homepage" = "https://github.com/zczcmlml/python-example-git-user"
+"Repository" = "https://github.com/zczcmlml/python-example-git-user"
+
+[tool.setuptools]
+# This is a user project with scripts, not a package
+py-modules = []
